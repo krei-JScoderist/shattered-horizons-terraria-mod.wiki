@@ -78,6 +78,7 @@
 * Leafcutter
 * Inky Manuscript
 * Tome of Transmutation
+* Featherstorm
 * Sands of the Ancient
 * Germination
 * Ectoplasmicity
@@ -100,19 +101,45 @@
 
 ### Ranger
 #### Bows
-* 
+* Fossil bow
+* Thornweaver
+* Eurydice's Lyre
+* Cryptstring
+* Lanternflame
+* Eclipse's String
+* True Eclipse's String
+* True Hallowed Repeater
+* Nature's Hunt
+* Mycelium Striker
 
 #### Guns
-*
+* Fossil Pistol
+* Shadow Rifle
+* Choice Unbroken
+* True Shadow Rifle
+* True Choice Unbroken
+* Life Piercer
+* Sporeburst Carbine
+* Puffball Punisher
+* Sporepiercer
 
 #### Darts
-*
+* Fossil Blowgun
+* Bone Blow
+* Fungal Needler
+* Vortex Coil Rifle
 
 #### Rockets
-*
+* Sporeblight Launcher
+* Voidstep Launcher
+
+#### Flamethrower
+* Mycoblaze Diffuser
+* Vortex Breather
 
 #### Others
-*
+* Ion Charge Launcher
+* Helios Interval
 
 
 ### Summoner
@@ -123,7 +150,6 @@
 * Granite Sentinel
 * Shackled Spirit
 * Dark Parasite
-*
 * Paracausal Convergence
 
 #### Sentries
