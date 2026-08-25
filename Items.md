@@ -1,1 +1,4 @@
 - [Accessories](Accessories)
+- [Ammo](Ammo)
+- [Armor](Armor)
+- [Weapons](Weapons)
