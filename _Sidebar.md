@@ -1,3 +1,4 @@
+* [[ Home ]]
 * [[ Content ]]
   * [[ Items ]]
     * [[ Accessories ]]
