@@ -1,1 +1,1 @@
-- [Accessories](accessories.md)
+- [Accessories](Accessories)
