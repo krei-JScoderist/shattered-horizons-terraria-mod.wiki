@@ -1,2 +1,4 @@
 * [[ Content ]]
   * [[ Items ]]
+    * [[ Accessories ]]
+    * [[ Weapons ]]
