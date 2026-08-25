@@ -1,11 +1,53 @@
 ### Melee
+### Swords
 * 
+
+#### Spears
+*
+
+#### Flails
+*
+
+#### Boomerangs
+*
+
+#### Yoyos
+*
+
+#### Others
+* 
+
 
 ### Magic
+#### Wands
 * 
 
+#### Spellbooks
+*
+
+#### Magic Guns
+*
+
+#### Others
+*
+
+
 ### Ranger
+#### Bows
 * 
+
+#### Guns
+*
+
+#### Darts
+*
+
+#### Rockets
+*
+
+#### Others
+*
+
 
 ### Summoner
 #### Minions
