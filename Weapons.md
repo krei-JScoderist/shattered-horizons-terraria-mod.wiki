@@ -1,5 +1,5 @@
 ### Melee
-### Swords
+#### Swords
 * Granite Shockblade
 * Skyblade Reforged
 * Astral Edge
@@ -41,13 +41,14 @@
 #### Others
 * Umbral Dagger
 
-
 #### Polearms
 * Wooden Bo
 * Bamboo Arnis
 * Shelldrum Staff
 * Carapace Spiral Staff'
 * Sol-Sinawali Twins
+
+
 
 ### Magic
 #### Wands
@@ -68,7 +69,6 @@
 * Chlorophyte Sprout
 * True Hallowed Aegis Staff
 * Nebula Convergence
-
 
 #### Spellbooks
 * Frost Flake
@@ -97,6 +97,7 @@
 * Granite Magic Weapon WIP
 * Fractured Hourglass
 * Veil of the Departed
+
 
 
 ### Ranger
@@ -140,6 +141,7 @@
 #### Others
 * Ion Charge Launcher
 * Helios Interval
+
 
 
 ### Summoner
