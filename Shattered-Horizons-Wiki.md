@@ -1,5 +1,3 @@
-# My Terraria Mod
-
 Welcome to the official wiki for **Shattered Horizons**!
 
 ## Content
