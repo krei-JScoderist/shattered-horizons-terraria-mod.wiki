@@ -1,22 +1,53 @@
 ### Melee
 ### Swords
-* 
+* Granite Shockblade
+* Skyblade Reforged
+* Astral Edge
+* Stellar Riftblade
+* Tortoiseshell Claymore
+* Carapace Cutter
+* Solar Katana
 
 #### Spears
-*
+* Bamboo Runcing
+* Stinger Spear
+* Doryktetos
+* Yari
+* Hellstone Partisan
+* Hoarfrost Halberd
+* Tortoise Lance
+* Carapace Pike
+* Kusanagi no Inabikari
 
 #### Flails
-*
+* Osteoblast Mace
+* Icebreaker
+* Shellsplitter
+* Beetle Nest
 
 #### Boomerangs
-*
+* Glass Boomerang
+* Coldsnap
+* Shell Spinner
+* Elytra Edge
 
 #### Yoyos
-*
+* Evenfall
+* Nimbus Spinner
+* Snapback Shell
+* Beetle Buzzer
+* Prominence
 
 #### Others
-* 
+* Umbral Dagger
 
+
+#### Polearms
+* Wooden Bo
+* Bamboo Arnis
+* Shelldrum Staff
+* Carapace Spiral Staff'
+* Sol-Sinawali Twins
 
 ### Magic
 #### Wands
