@@ -20,16 +20,51 @@
 
 ### Magic
 #### Wands
-* 
+* Oracle's Light
+* Chaos Staff
+* Meteor Spark
+* Pyroclast Staff
+* Twilight's Veil
+* Cobalt Talisman
+* Palladium Lances-taff
+* Mythril Fang
+* Orichalcum Bloomstaff
+* Adamantite Forge-staff
+* Titanium Spark
+* Scimitar of the Mirage
+* True Twilight's Veil
+* Hallowed Aegis Staff
+* Chlorophyte Sprout
+* True Hallowed Aegis Staff
+* Nebula Convergence
+
 
 #### Spellbooks
-*
+* Frost Flake
+* Apprentice's Spellbook
+* Dustlight Tome
+* Sparkbinder
+* Leafcutter
+* Inky Manuscript
+* Tome of Transmutation
+* Sands of the Ancient
+* Germination
+* Ectoplasmicity
+* Nebula Codex
 
 #### Magic Guns
-*
+* Starfire Carbine
+* Arcane Aquabus
+* Glassfire Blaster
+* Ecto Blaster
+* Nebula Neuro-Laser
 
 #### Others
-*
+* Sporelight Lantern
+* Celestial Compass
+* Granite Magic Weapon WIP
+* Fractured Hourglass
+* Veil of the Departed
 
 
 ### Ranger
