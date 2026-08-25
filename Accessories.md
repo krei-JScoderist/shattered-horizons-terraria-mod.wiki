@@ -1,0 +1,4 @@
+- Melee
+- Magic
+- Ranger
+- Summoner
