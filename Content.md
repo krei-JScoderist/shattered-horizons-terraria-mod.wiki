@@ -1,4 +1,4 @@
-- [Items](Items)
+- [Items](Content/Items)
 - [NPCs](NPCs)
 - [Buffs](Buffs)
 - [Projectiles](Projectiles)
