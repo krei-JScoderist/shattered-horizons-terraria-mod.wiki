@@ -10,10 +10,9 @@
 * Archmage's Insignia
 
 ### Ranger
-* Basic Quiver
 * Marksman's Slingstrap
-* Mycelial Quiver
-* Shroomtech Multiscope
+* Marksman's Shroomstrap
+* Shroomtech Multipurpose-scope
 * Deadeye Sovereign
 
 ### Summoner
