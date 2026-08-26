@@ -11,7 +11,7 @@
 
 ### Ranger
 * Marksman's Rest
-* Mycelial Rest
+* Marksman's Shroomite Scope
 * Shroomtech Multipurpose-scope
 * Deadeye Sovereign
 
