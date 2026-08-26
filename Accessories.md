@@ -10,8 +10,8 @@
 * Archmage's Insignia
 
 ### Ranger
-* Marksman's Slingstrap
-* Marksman's Shroomstrap
+* Marksman's Rest
+* Mycelial Rest
 * Shroomtech Multipurpose-scope
 * Deadeye Sovereign
 
