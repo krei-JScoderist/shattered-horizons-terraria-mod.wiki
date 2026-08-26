@@ -17,12 +17,11 @@
 * Deadeye Sovereign
 
 ### Summoner
-* Flinx Charm
-* Beekeeper's Totem
-* Obsidian Talisman
+* Carved Whistle
+* Dark Whistle
 * Broodweaver Brooch
 * Silkweaver's Charm
-* Spiritbinder's Charm
+* Spiritbinder's Whistle
 * Overlord's Sigil
 * Xeno Reflex Matrix
 * Primordial Idol
